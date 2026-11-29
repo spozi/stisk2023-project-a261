@@ -55,7 +55,7 @@ long_gaps = int((gaps > 8).sum())
 
 # Dashboard
 
-## Row {height="18%"}
+## Row
 
 ::: {.valuebox icon="calendar-event" color="secondary"}
 Latest announcement
@@ -67,6 +67,7 @@ Latest announcement
 #| content: valuebox
 #| title: "RON95 (BUDI 95), per litre"
 # A value box shows a dictionary. Give it text (an f-string), not a NumPy number.
+# This row has no height, so Quarto makes it tall enough for the boxes on any screen.
 dict(icon="fuel-pump", color="success", value=numbers["RON95 (BUDI 95)"])
 ```
 
